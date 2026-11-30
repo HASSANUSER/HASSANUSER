@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="t d">
+<title id="t">How I build</title><desc id="d">A four-stage process from problem to prototype to systems to iteration.</desc>
+<defs><linearGradient id="g" x2="1"><stop stop-color="#0d1b2d"/><stop offset="1" stop-color="#13283b"/></linearGradient></defs>
+<rect width="900" height="260" rx="18" fill="#0a1220"/>
+<g font-family="ui-monospace,monospace">
+ <text x="34" y="42" fill="#e7b66b" font-size="12" letter-spacing="3">THE BUILD LOOP</text>
+ <g fill="url(#g)" stroke="#2c526b">
+  <rect x="30" y="82" width="185" height="112" rx="12"/><rect x="250" y="82" width="185" height="112" rx="12"/><rect x="470" y="82" width="185" height="112" rx="12"/><rect x="690" y="82" width="180" height="112" rx="12"/>
+ </g>
+ <g fill="#22d3ee" font-size="12"><text x="50" y="112">01 / DISCOVER</text><text x="270" y="112">02 / PROTOTYPE</text><text x="490" y="112">03 / ENGINEER</text><text x="710" y="112">04 / ITERATE</text></g>
+ <g fill="#f3f7fb" font-size="18" font-weight="bold"><text x="50" y="145">Find the problem</text><text x="270" y="145">Make it tangible</text><text x="490" y="145">Build the system</text><text x="710" y="145">Test &amp; improve</text></g>
+ <g stroke="#e7b66b" stroke-width="2" fill="none"><path d="M215 138h28l-7-6m7 6-7 6M435 138h28l-7-6m7 6-7 6M655 138h28l-7-6m7 6-7 6"/></g>
+ <text x="34" y="232" fill="#8fa9c0" font-size="12">Curiosity → useful software → real-world feedback</text>
+</g></svg>
