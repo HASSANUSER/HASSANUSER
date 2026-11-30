@@ -84,6 +84,17 @@ I like taking ideas from a rough concept to a working product: understanding the
   <img src="https://skillicons.dev/icons?i=js,react,vite,python,supabase,netlify,github,githubactions,html,css&theme=dark" alt="JavaScript, React, Vite, Python, Supabase, Netlify, GitHub, GitHub Actions, HTML and CSS" />
 </div>
 
+
+## Contribution activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HASSANUSER/HASSANUSER/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HASSANUSER/HASSANUSER/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated contribution graph snake" src="https://raw.githubusercontent.com/HASSANUSER/HASSANUSER/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
+
 ## GitHub activity
 
 <div align="center">
