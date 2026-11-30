@@ -65,9 +65,9 @@ I like taking ideas from a rough concept to a working product: understanding the
       <sub>Experimental research · Private repository</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>◈ LEAF</h3>
-      <p>A productivity-focused app experiment exploring a clean, useful digital experience.</p>
-      <a href="https://github.com/HASSANUSER/LEAF_app">Repository ↗</a>
+      <h3>◈ E-Commerce Scraper</h3>
+      <p>A modular Node.js pipeline for collecting, normalizing, and exporting product catalog data.</p>
+      <a href="https://github.com/HASSANUSER/ecommerce-product-scraper">Repository ↗</a>
     </td>
   </tr>
 </table>
