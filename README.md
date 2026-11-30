@@ -65,9 +65,9 @@ I like taking ideas from a rough concept to a working product: understanding the
       <sub>Experimental research · Private repository</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>◈ Web & automation experiments</h3>
-      <p>Small tools and workflow experiments — learning by shipping, measuring, and iterating.</p>
-      <a href="https://github.com/HASSANUSER">Explore repositories ↗</a>
+      <h3>◈ LEAF</h3>
+      <p>A productivity-focused app experiment exploring a clean, useful digital experience.</p>
+      <a href="https://github.com/HASSANUSER/LEAF_app">Repository ↗</a>
     </td>
   </tr>
 </table>
